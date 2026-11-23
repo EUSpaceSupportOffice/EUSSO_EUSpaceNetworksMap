@@ -825,11 +825,11 @@
     },
     {
       "Name": "ABGi Poland (Leader of the consortium) and Institute of Geodesy and Cartography",
-      "Address": "ul. Postepu 15 02-676 Warszawa, POLSKA Adgar Plaza One - Warszawa, Poland",
+      "Address": "ABGi Poland, ul. Postępu 15, 02-676 - Warszawa, Poland",
       "Coordinates": "52.18016056165574, 20.99605235872738",
       "Contact": "Pawel Kwiatkowski",
-      "Email": "pawel.kwiatkowski@abgi-poland.com",
-      "Link": "http://www.igik.edu.pl/en"
+      "Email": "contact@abgi-poland.com",
+      "Link": "https://abgi-poland.com/"
     },
     {
       "Name": "CloudFerro",
