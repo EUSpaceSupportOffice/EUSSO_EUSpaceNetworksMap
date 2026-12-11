@@ -2865,12 +2865,12 @@
         "Link": "https://www.aircentre.org/en"
     },
     {
-        "Name": "Portuguese Institute for the Sea and Atmosphere",
-        "Address": "Rua C do Aeroporto, 1749-077 Lisboa, Portugal",
-        "Coordinates": "38.77605924957247, -9.124806208107634",
+        "Name": "National Laboratory of Civil Engineering (LNEC)",
+        "Address": "Av. do Brasil 101, 1700-066 Lisboa, Portugal",
+        "Coordinates": "38.75891660009459, -9.141196318012138",
         "Contact": "Cristina Ponte Lira",
-        "Email": "cristina.lira@ipma.pt",
-        "Link": "https://www.ipma.pt/en/oipma/quem/ipma/"
+        "Email": "clira@lnec.pt",
+        "Link": "https://www.lnec.pt/en"
     },
     {
         "Name": "CBK PAN",
