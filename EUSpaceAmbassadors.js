@@ -72,6 +72,14 @@
       "Link": "https://www.iggi-up.org/"
     },
     {
+       "Name": "Officina Stellare Spa",
+      "Address": "Via della Tecnica, 87/89, 36030 Sarcedo VI, Italy",
+      "Coordinates": "45.70380781249177, 11.50702803809197",
+      "Contact": "Lisa Maretto",
+      "Email": "lisa.maretto@officinastellare.com",
+      "Link": "https://www.officinastellare.com/"
+    },
+    {
        "Name": "Henri Coanda Air Force Academy",
       "Address": "Strada Mihai Viteazul 160, 500187 Brașov, Romania",
       "Coordinates": "45.662888221618026, 25.590364655658373",
