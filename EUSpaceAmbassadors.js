@@ -95,6 +95,14 @@
       "Email": "sajad.tabibi@uni.lu",
       "Link": "https://www.uni.lu/en/"
     },
+   {
+      "Name": "FFBS-fashion for Biodiversity Solutions GmbH",
+      "Address": "Elbersfelder Straße 16, 58095 Hagen, Deutschland",
+      "Coordinates": "51.35778900539773, 7.472606388923544",
+      "Contact": "Chandra Prakash",
+      "Email": "prakash@fashionforbiodiversity.com",
+      "Link": "https://www.fashionforbiodiversity.com/"
+    },
     ];
 
     exports =EUSAmbs;
