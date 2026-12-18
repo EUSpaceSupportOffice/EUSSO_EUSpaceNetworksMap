@@ -16,6 +16,14 @@
       "Link": "https://www.arcsec.space/"
     },
     {
+      "Name": "Cosmos for humanity",
+      "Address": "5, Place du Palais Bourbon, 75007, Paris, France",
+      "Coordinates": "48.860536574113475, 2.3188951988065676",
+      "Contact": "Claire Elss",
+      "Email": "claire.elss@cosmosforhumanity.org",
+      "Link": "https://www.cosmosforhumanity.org/"
+    },
+    {
       "Name": "GMV Innovating Solutions",
       "Address": "Calle de Isaac Newton (P I Tres Cantos) 11, 28760, Tres Cantos (Madrid), Spain",
       "Coordinates": "40.591439667256644, -3.706654489344477",
